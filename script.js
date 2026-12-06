@@ -1,5 +1,13 @@
-function shortcut(s1, s2) {
+/*function shortcut(s1, s2) {
   // your code here
+  if( s1!=="" && s2!=="")
+  {
+	  return s1[0] + s2[0];
+  }
+  else
+  {
+	  return "";
+  }
 }
 
 // Do not change the code below.
